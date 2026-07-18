@@ -1,0 +1,49 @@
+List-A mutable collection of items.
+Tuple-An immutable collection of items.
+Dictionary-A collection of key value pairs.
+Set-A collection of unique items.
+String-A sequence of characters.
+Function-A reusable block of code.
+Variable-A named storage location.
+Loop-A structure that repeats code.
+Conditional-A statement that executes based on a condition.
+Class-A blueprint for creating objects.
+Object-An instance of a class.
+Module-A file containing Python code.
+Package-A collection of modules.
+Exception-An error that can be handled.
+Iterator-An object that allows iteration over a collection.
+Generator-A function that yields values one at a time.
+Decorator-A function that modifies another function.
+Lambda-An anonymous function defined with lambda.
+List Comprehension-A concise way to create lists.
+Slice-A subset of a sequence.
+Keyword-A reserved word in Python.
+Argument-A value passed to a function.
+Return-A statement that exits a function and sends a value back.
+Import-To include modules in your code.
+Syntax-The rules that define the structure of Python code.
+Comment-Text in code that is ignored by the interpreter.
+Indentation-Whitespace used to define code blocks.
+Scope-The region where a variable is accessible.
+Library-A collection of pre written code.
+API-A set of rules for interacting with software components.
+DataFrame-A two dimensional data structure from pandas.
+JSON-A lightweight data interchange format.
+Pip-A package manager for Python.
+Framework-A structure that supports building applications.
+Test-A procedure to verify the correctness of code.
+Debugging-The process of finding and fixing errors.
+Repository-A storage location for code, often on platforms like GitHub.
+Version Control-A system for managing changes to code.
+Concurrency-The ability to run multiple tasks simultaneously.
+Thread-A sequence of execution within a program.
+Async-A way to handle tasks that run concurrently.
+Encoding-The process of converting data into a specific format.
+Serialization-The conversion of an object to a byte stream.
+Shell-A commandline interface for executing Python code.
+Compile-The process of converting code into machine language.
+Framework-A platform for building applications.
+CLI-Command Line Interface for interacting with software.
+Decorator-A function that adds functionality to another function.
+Whitespace-Space in code used for formatting and readability

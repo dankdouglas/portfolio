@@ -1,0 +1,12 @@
+from assets.scripts.classes.gameClass import Game
+
+
+
+def main():
+    game = Game()
+
+
+
+if __name__ == "__main__":
+    main()
+
